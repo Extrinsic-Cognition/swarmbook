@@ -1,0 +1,11 @@
+@font-face { font-family: 'Bodoni 72'; src: url('./Gelasio.ttf') format('truetype'); font-weight: 400 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Bodoni 72'; src: url('./Gelasio-Italic.ttf') format('truetype'); font-weight: 400 700; font-style: italic; font-display: block; }
+@font-face { font-family: 'Gelasio'; src: url('./Gelasio.ttf') format('truetype'); font-weight: 400 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Gelasio'; src: url('./Gelasio-Italic.ttf') format('truetype'); font-weight: 400 700; font-style: italic; font-display: block; }
+@font-face { font-family: 'Georgia'; src: url('./Gelasio.ttf') format('truetype'); font-weight: 400 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Georgia'; src: url('./Gelasio-Italic.ttf') format('truetype'); font-weight: 400 700; font-style: italic; font-display: block; }
+/* DM Sans, the mint's text face (dyson-society/app/fonts, SIL OFL 1.1 beside them), for Harmony's text since his Oct 25 2026 go on the one window:
+   the mint's type on every tab (Bodoni for the titles, as 'Bodoni 72' above; DM Sans for the words). Local files only: no font is fetched. */
+@font-face { font-family: 'DM Sans'; src: url('../dyson-society/app/fonts/dm-sans-400.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'DM Sans'; src: url('../dyson-society/app/fonts/dm-sans-500.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: 'DM Sans'; src: url('../dyson-society/app/fonts/dm-sans-600.ttf') format('truetype'); font-weight: 600 700; font-style: normal; font-display: block; }

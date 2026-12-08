@@ -1,0 +1,13 @@
+{
+  "name": "swarmbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Swarmbook Cloudflare Worker, D1/R2/Durable Object backend, and frontend modules.",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 harmony-app/ui/intro/dyson-society/worker/*.test.mjs harmony-app/ui/intro/dyson-society/app/*.test.mjs"
+  }
+}

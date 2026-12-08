@@ -1,0 +1,66 @@
+{
+  "name": "swarmbook",
+  "main": "harmony-app/ui/intro/dyson-society/worker/main.mjs",
+  "vars": {
+    "PREMINT_ENABLED": "false",
+    "PAYMENTS_PAUSED": "true",
+    "SOLANA_RPC": "https://api.devnet.solana.com",
+    "SPACE_ROUTER_SWARMTRACE_SOL": "0.1"
+  },
+  "r2_buckets": [
+    {
+      "binding": "VAULT",
+      "bucket_name": "swarmbook-vault"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "swarmbook-db",
+      "database_id": "<your-d1-database-id>",
+      "migrations_dir": "harmony-app/ui/intro/dyson-society/worker/migrations"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "DROPS_LIVE",
+        "class_name": "DropsLive"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "drops-live-1",
+      "new_sqlite_classes": ["DropsLive"]
+    }
+  ],
+  "account_id": "<your-cloudflare-account-id>",
+  // Set compatibility_date to your target Workers runtime date
+  "compatibility_date": "<YYYY-MM-DD>",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./harmony-app/ui/intro/dyson-society/app",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/",
+      "/r/*",
+      "/referral",
+      "/claim",
+      "/api/premint/*",
+      "/space-router/*",
+      "/wish",
+      "/.well-known/apple-app-site-association",
+      "/.well-known/assetlinks.json",
+      "/vault/*",
+      "/*.mp4",
+      "/*.m4a",
+      "/*.mp3",
+      "/*.webm",
+      "/*.dmg"
+    ],
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

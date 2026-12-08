@@ -1,0 +1,16 @@
+{
+  "schema": "nestos.release.v1",
+  "status": "unpublished",
+  "platforms": {
+    "macos": {
+      "url": "https://swarmbook.com/app/DysonLight-Harmony.dmg",
+      "bytes": 83382395,
+      "sha256": "de5ff0d13292008914418125a92913ff3f576faee7b8269fe3cb847d8df9cd83",
+      "version": "0.0.0",
+      "notarized": true
+    },
+    "windows": null,
+    "linux": null
+  },
+  "launch": null
+}
