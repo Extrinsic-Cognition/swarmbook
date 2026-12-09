@@ -97,7 +97,7 @@ test('the seat this browser carries: among the wallets that signed in here, the 
 test('the trail\'s end page keeps the laws: no second law of days, no NFT words, no Society tier handler on a creator plan, the holder\'s road, one module and no other script, its sheets present, nothing perpetual at rest', () => {
   const html = readFileSync(here('swarmtrace.html'), 'utf8');
   assert.doesNotMatch(html, /data-days|EXCLUSIVE_DAYS|subscribers' for/, 'the old 7-day law stays gone');
-  assert.doesNotMatch(html, /Save NFT metadata|NFT issued/);
+  assert.doesNotMatch(html, /Save NFT metadata|NFT issued/); assert.match(html, /<a [^>]*id="tt-open-cta" href="\.\/creator\.html">Open Your SwarmTrace<\/a>/, 'a tracenet has a door: the press opens its setup, never the mint');
   assert.doesNotMatch(html, /data-mint-tier=/, 'no Society tier handler is reached from this page');
   assert.match(html, /<button[^>]*id="tn-holder"[^>]*data-mint-holder[^>]*>[^<]*<\/button>/, 'the holder\'s road stays');
   assert.match(html, /Restore Society access/);

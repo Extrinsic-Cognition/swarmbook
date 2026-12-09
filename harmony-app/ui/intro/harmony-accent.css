@@ -108,13 +108,12 @@ html body[data-canvas-skin="spool"].top-tab-canvas.golem-canvas-open:not(.dl-gla
 }
 .golem-tab-cell.selected .golem-tab-close { color: var(--harmony-orange); }
 .nav-item.active { border-color: var(--harmony-orange-edge); box-shadow: inset 2px 0 var(--harmony-orange); }
-.focus-button, .primary, .harmony-chat .hc-send, .budget-form button {
+.focus-button, .primary, .harmony-chat .hc-send {
   background: var(--harmony-orange);
   border-color: var(--harmony-orange-edge);
   color: var(--harmony-on-orange);
 }
 .focus-button.on { background: transparent; color: var(--gold); }
-.cosmo-fill { background: linear-gradient(90deg, var(--harmony-orange-edge), var(--harmony-orange) 60%, #ffdab3); }
 .lane-fill { background: var(--harmony-orange); }
 
 /* Welcome and creator. No changes to films, character artwork or status colors. */

@@ -1,0 +1,11 @@
+when:
+  - event: ["push", "pull_request"]
+    branch: ["main"]
+
+dependencies:
+  nixpkgs:
+    - nodejs_22
+
+steps:
+  - name: Run standalone unit tests
+    command: npm test

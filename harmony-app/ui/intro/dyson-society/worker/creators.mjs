@@ -146,7 +146,7 @@ export async function creatorDoors({ request, env, url, path, clock, clockMs, js
     const { register, source } = creator, [avatar, stamps, pulls, price] = await Promise.all([avatarFor(env, parts[0], register.avatar), stampsOf(env, parts[0]), pullsOf(env, parts[0]), priceOf(env, parts[0])]);
     return json({ ...register, avatar, source, bronze: { card: Boolean(register.stripe && register.price) || parts[0] === FIRST_SWARMTRACE, usd: register.bronzeUsd }, stamps, pulls, tank: tankTerms(price, parts[0]) });
   }
-  if (request.method === 'POST' && parts.length === 2 && (parts[1] === 'price' || parts[1] === 'subscribe')) return tankDoors({ request, env, url, creator: await creatorOf(env, url.origin, parts[0]), handle: parts[0], verb: parts[1], clockMs, json, fail, walletOf, keyOf });
+  if (parts.length === 2 && ((request.method === 'POST' && (parts[1] === 'price' || parts[1] === 'subscribe')) || (request.method === 'GET' && parts[1] === 'payouts'))) return tankDoors({ request, env, url, creator: await creatorOf(env, url.origin, parts[0]), handle: parts[0], verb: parts[1], clockMs, json, fail, walletOf, keyOf });
   if (request.method === 'POST' && parts.length === 2 && parts[1] === 'stamps') { const res = await submitStamp({ env, origin: url.origin, handle: parts[0], input: await request.json().catch(() => ({})), clock, clockMs, fail }); return json(res.body, res.status); }
   if (request.method === 'POST' && parts.length === 0) {
     if (request.headers.get('origin') !== url.origin) fail('Use this website.', 403);
